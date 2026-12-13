@@ -1,0 +1,42 @@
+*{
+            margin: 0;
+            padding:0;
+            font-family:"Helvetica Now Display";
+            box-sizing:border-box;
+        }
+        html,body{
+            width:100%;
+            height:100%;
+        }
+
+        #main{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width:100%;
+            height:100%;
+            background-color: #222;
+        }
+        h1{
+            color:#555;
+            font-size:10rem;
+            font-weight: 600;
+            letter-spacing:-1rem;
+            user-select: none;
+        }
+
+        input{
+            display: none;
+        }
+
+        #btn{
+            padding : 12px 22px;
+            background-color:rgb(127, 229, 255);
+            color:bisque;
+            font-weight: 600;
+            border-radius: 5px;
+        }
+
+        #main #btn:hover {
+            background-color: rgb(0, 102, 255);
+        }
